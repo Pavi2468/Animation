@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+</head>
+    <style>
+
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    color: red;
+    font-size: 40px;
+    animation: glow 2s infinite alternate;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 60px;
+}
+
+.box {
+    width: 180px;
+    height: 180px;
+    background-color: #222;
+    border: 2px solid red;
+    border-radius: 15px;
+    padding: 15px;
+    box-sizing: border-box;
+    animation: move 2s infinite alternate;
+    transition: 0.5s;
+}
+
+.box h2 {
+    color: red;
+    margin-top: 40px;
+}
+
+.box:hover {
+    background-color: red;
+    transform: scale(1.15);
+    box-shadow: 0 0 25px red;
+}
+
+@keyframes move {
+    0% {
+        transform: translateY(0px);
+    }
+
+    100% {
+        transform: translateY(-25px);
+    }
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px red;
+    }
+
+    to {
+        text-shadow: 0 0 25px red;
+    }
+}
+
+</style>
+<body>
+    <h1>POWER FITNESS GYM</h1>
+
+<h3>NO PAIN NO GAIN</h3>
+
+<div class="container">
+
+<div class="box">
+<h2>CHEST</h2>
+<p>Chest Workout</p>
+</div>
+
+<div class="box">
+<h2>BICEPS</h2>
+<p>Arm Workout</p>
+</div>
+
+<div class="box">
+<h2>LEGS</h2>
+<p>Leg Workout</p>
+</div>
+
+<div class="box">
+<h2>ABS</h2>
+<p>Core Workout</p>
+</div>
+
+<div class="box">
+<h2>SHOULDER</h2>
+<p>Shoulder Workout</p>
+</div>
+
+</div>
+
+</body>
+</html>
